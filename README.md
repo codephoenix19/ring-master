@@ -34,3 +34,6 @@ We don't just hope the system works; we try to break it. The included test suite
 * **Gossip Protocol**: Implement a background thread where nodes "talk" to each other to detect failures instead of relying on the Coordinator.
 * **Persistent Storage**: Replace the `HashMap` in `StorageNode` with actual file I/O to simulate a real database.
 * **MurmurHash3 Optimization**: Upgrade from 128-bit to a faster 32-bit MurmurHash for low-latency routing.
+
+## Note
+LLM was used to generate the readme file
